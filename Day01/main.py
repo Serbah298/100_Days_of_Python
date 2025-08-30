@@ -1,5 +1,6 @@
 #Greeting
 welcome = "Welcome to the Band Name Generator"
+test = "test change"
 print(welcome)
 
 #Ask the user where they grew up.
